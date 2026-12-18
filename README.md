@@ -17,16 +17,14 @@
   <p> -Может читать и писать в logs (группа developers) </p>
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_2.png" />
   
-  # 3.	Обновление системы:
-  <p> o	Настроил подключение к интернету через NAT и Bridged. </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_5.png" />
+  # 3. Изучение команд для работы с пользователями:
+  <p> o	Изучил команды: useradd, usermod, groupadd, passwd, chown, chmod. </p>
+  <p> o	Изменил пароль для пользователя user1. </p>
+  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
+  <p> o	Заблокировал учетную запись пользователя user2. </p>
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
   
-  <p> o	Выполнил обновление системы, используя sudo apt-get update и sudo apt-get upgrade. </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_3.png" />
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_4.png" />
-  
-  # 4. Настройка SSH:
+  # 4. Мониторинг активности пользователей:
   <p> o	Установил и настроил SSH-сервер. </p>
   <p>Установка SSH пакетов (-y : Согласие на все вопросы)</p>
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_7.png" />
