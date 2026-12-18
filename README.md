@@ -10,9 +10,11 @@
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_1.png" />
 
   
-  # 2. Установка Debian:
-  <p> o	Скачал ISO-образ Debian и установил его на виртуальную машину. </p>
-  <p> o	Настроил основные параметры </p>
+  # 2. Настройка прав доступа:
+  <p> o	Создал каталог /home/admin/data и /home/admin/logs. </p>
+  <p> o	Настроил права доступа к этим каталогам: </p>
+  <p> -Может редактировать файлы в data (только admin) </p>
+  <p> -Может читать и писать в logs (группа developers) </p>
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_2.png" />
   
   # 3.	Обновление системы:
