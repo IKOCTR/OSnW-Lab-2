@@ -18,14 +18,17 @@
   <p> o	Настроил права доступа к этим каталогам: </p>
   <p> -Может редактировать файлы в data (только admin) </p>
   <p> -Может читать и писать в logs (группа developers) </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_4.png" />
+  <div display="flex">
+    <img width="40%" height="40%" alt="image" src="Лаба 2/lab2_4.png" />
+    <img width="40%" height="40%" alt="image" src="Лаба 2/lab2_5.png" />
+  </div>
   
   # 3. Изучение команд для работы с пользователями:
   <p> o	Изучил команды: useradd, usermod, groupadd, passwd, chown, chmod. </p>
   <p> o	Изменил пароль для пользователя user1. </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_6.png" />
   <p> o	Заблокировал учетную запись пользователя user2. </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_7.png" />
   
   # 4. Мониторинг активности пользователей:
   <p> o	Использовал команды who, w, last для мониторинга активности пользователей. </p>
