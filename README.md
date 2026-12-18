@@ -35,5 +35,10 @@
 
   # 5. Автоматизация управления пользователями:
   <p> o	Создал bash-скрипт, который автоматически создает пользователей и группы из текстового файла с заранее заданными именами. </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
+  <div display="flex">
+    <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_8.png" />
+    <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_9.png" />
+    <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_10.png" />
+    <img width="45%" height="45%" alt="image" src="Лаба 2/lab2_11.png" />
+  </div>
 </div>
