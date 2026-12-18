@@ -18,7 +18,7 @@
   <p> o	Настроил права доступа к этим каталогам: </p>
   <p> -Может редактировать файлы в data (только admin) </p>
   <p> -Может читать и писать в logs (группа developers) </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_2.png" />
+  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_4.png" />
   
   # 3. Изучение команд для работы с пользователями:
   <p> o	Изучил команды: useradd, usermod, groupadd, passwd, chown, chmod. </p>
