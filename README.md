@@ -26,9 +26,8 @@
   # 3. Изучение команд для работы с пользователями:
   <p> o	Изучил команды: useradd, usermod, groupadd, passwd, chown, chmod. </p>
   <p> o	Изменил пароль для пользователя user1. </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_6.png" />
   <p> o	Заблокировал учетную запись пользователя user2. </p>
-  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_7.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_6.png" />
   
   # 4. Мониторинг активности пользователей:
   <p> o	Использовал команды who, w, last для мониторинга активности пользователей. </p>
