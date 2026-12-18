@@ -19,8 +19,8 @@
   <p> -Может редактировать файлы в data (только admin) </p>
   <p> -Может читать и писать в logs (группа developers) </p>
   <div display="flex">
-    <img width="40%" height="40%" alt="image" src="Лаба 2/lab2_4.png" />
-    <img width="40%" height="40%" alt="image" src="Лаба 2/lab2_5.png" />
+    <img width="40%" height="45%" alt="image" src="Лаба 2/lab2_4.png" />
+    <img width="40%" height="45%" alt="image" src="Лаба 2/lab2_5.png" />
   </div>
   
   # 3. Изучение команд для работы с пользователями:
