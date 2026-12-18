@@ -25,39 +25,10 @@
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
   
   # 4. Мониторинг активности пользователей:
-  <p> o	Установил и настроил SSH-сервер. </p>
-  <p>Установка SSH пакетов (-y : Согласие на все вопросы)</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_7.png" />
-  <p>Установил службу SSH в авто-загрузку</p>
-  <p> (--now : включить службу сейчас без перезагрузки) </p>
-  <p> (systemctl enable : авто-загрузка служб)</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_8.png" />
-  <p> o Подключился по SSH с основного ПК к ВМ </p>
-  <p>По паролю:</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_9.png" />
-  <p>По ключу:</p>
-  <p>Создал ключ SSH по типу шифрования : ed25519</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_10.png" />
-  <p>Создал директорию .shh для ключа (проверил что дир. создалась корректно)</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_11.png" />
-  <p>В файл с ключом, записал ключ-pub (замок) из хоста (который создал пару шагов назад)</p>
-  <p>Установил права доступа к .shh директории и файлу с ключом-pub (для корректной работы)</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_12.png" />
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_13.png" />
-  <div align="left">
-    <p><strong> "700 и 600" ? : </strong></p>
-    <p>1-ая цифра: Владелец файла</p>
-    <p>2-ая цифра: Группа в которую входит владелец файла</p>
-    <p>3-ая цифра: Остальные пользователи</p>
-    <p><strong> Обозначения: </strong></p>
-    <p>4 — Чтение (Read)</p>
-    <p>2 — Редактирование/Запись (Write)</p>
-    <p>1 —  Выполнение/Вход в папку (Execute)</p>
-    <p><strong> Формулы: </strong></p>
-    <p> Цифра 7 (4 + 2 + 1) : Можно Читать/Редакт/Выполнять </p>
-    <p> Цифра 6 (4 + 2) : Можно Читать и Редактировать </p>
-    <p> Для папки даем все, для файла с ключом запуск не требуеться (это не программа)</p>
-  </div>
-  <p>Вышел -> Вошел по ключу (пароль не потребовали)</p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_14.png" />
+  <p> o	Использовал команды who, w, last для мониторинга активности пользователей. </p>
+  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
+
+  # 5. Автоматизация управления пользователями:
+  <p> o	Создал bash-скрипт, который автоматически создает пользователей и группы из текстового файла с заранее заданными именами. </p>
+  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_6.png" />
 </div>
