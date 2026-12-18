@@ -5,7 +5,7 @@
   
   # 1. Создание пользователей и групп:
   <p> o	Создал трех новых пользователей: admin, user1, user2 </p>
-  <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_1.png" />
+  <img width="70%" height="70%" alt="image" src="Лаба 2/lab2_1.png" />
   <p> o	Создал две группы: developers и testers. Добавил в них соответствующих пользователей. </p>
   <img width="70%" height="70%" alt="image" src="https://github.com/IKOCTR/Labs_OC_and_Webs/blob/main/Lab1_1.png" />
 
